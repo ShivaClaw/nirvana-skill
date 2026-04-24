@@ -1,5 +1,5 @@
 ---
-name: nirvana-local
+name: project-nirvana-skill
 description: Privacy-preserving context stripper for OpenClaw. Strip SOUL/USER/MEMORY before cloud API calls. Assumes you have your own local LLM. Saves 85%+ tokens, protects privacy.
 version: "1.0.0"
 author: Shiva
